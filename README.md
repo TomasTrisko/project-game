@@ -1,7 +1,5 @@
 # Cyber-Runner
 
-# Cyber-Runner
-
 2D sci-fi pixel-art akční plošinovka vyvíjená v enginu **Godot 4**. Každé patro stráženého megakomplexu je těžší, ale hráč s každým patrem sílí díky černému trhu a unikátním perkům.
 
 ## Ovládání (Prototyp v0.1)
